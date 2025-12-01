@@ -1,23 +1,22 @@
-# Python System
+# 1. Python System (Sampah kompilasi)
 __pycache__/
 *.py[cod]
 
-# Virtual Environment (Wajib di-ignore!)
+# 2. Virtual Environment (WAJIB: Folder venv kamu)
 venv/
-env/
 .env
 
-# Dataset & Large Files
+# 3. Dataset (Folder dataset_raw dan datasets kamu)
+dataset_raw/
 datasets/
-dataset_ra
 *.zip
 
-# Secrets (Hati-hati!)
+# 4. Training Logs & Models (PENTING!)
+# Kita ignore folder ini karena isinya besar (run_1 s.d run_19)
+mask_project_local/
+
+# 5. Secrets (Kunci rahasia)
 kaggle.json
 
-# YOLO Training logs (Opsional: kalau mau pamer hasil training, jangan ignore ini.
-# Tapi kalau folder runs terlalu besar, bisa di-ignore)
-# runs/
-
-# VS Code settings
+# 6. VS Code Settings
 .vscode/
