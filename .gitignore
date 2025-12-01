@@ -1,0 +1,23 @@
+# Python System
+__pycache__/
+*.py[cod]
+
+# Virtual Environment (Wajib di-ignore!)
+venv/
+env/
+.env
+
+# Dataset & Large Files
+datasets/
+dataset_ra
+*.zip
+
+# Secrets (Hati-hati!)
+kaggle.json
+
+# YOLO Training logs (Opsional: kalau mau pamer hasil training, jangan ignore ini.
+# Tapi kalau folder runs terlalu besar, bisa di-ignore)
+# runs/
+
+# VS Code settings
+.vscode/

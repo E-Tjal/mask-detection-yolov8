@@ -1,0 +1,7 @@
+
+path: C:/Users/Ical/Documents/GIthub_Project/Mini-project-Deep-Learning/datasets/face_mask # Absolute path (safe for Windows)
+train: images/train
+val: images/val
+
+nc: 3
+names: ['with_mask', 'without_mask', 'mask_weared_incorrect']
